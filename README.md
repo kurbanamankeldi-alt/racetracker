@@ -6,6 +6,8 @@ Racetracker is a real-time race management system for Beachside Racetrack. Staff
 
 https://racetracker-mkjs.onrender.com/
 
+Note: password for private page is 123
+
 ## Setup and startup
 
 1. Install Node.js 24 and run `npm install` from the project root.
