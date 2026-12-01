@@ -49,15 +49,12 @@ export function setUpControl(socket, races, io) {
     socket.on('end-clicked', ()=>{
         raceEvents.emit("race:end");          
     })      
-}
 
-//listen to countdown expired
-export function initializeRaceControl(races, io) {
-
+    //listen to countdown expired
     raceEvents.on("countdown:expired", () => {
         console.log("Countdown expired")
         finishRace(races, io);
-    });
+    });    
 }
 
 // finish logic

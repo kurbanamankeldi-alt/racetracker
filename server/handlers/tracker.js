@@ -1,7 +1,6 @@
-import { getCountdownState } from "./countdown.js"
 import { saveState } from "../state.js"
 
-export function setUpLapline(socket, races, io) {
+export function setUpLapline(socket, races, io, countdown) {
 
     // Initial state request
     socket.on('races:get-state', () => {
@@ -40,7 +39,7 @@ export function setUpLapline(socket, races, io) {
         }
 
         // Get countdown state
-        const currentTime = getCountdownState()
+        const currentTime = countdown.getState()
 
         if (!carObj.times) carObj.times = []
         if (!carObj.laptime) carObj.laptime = []

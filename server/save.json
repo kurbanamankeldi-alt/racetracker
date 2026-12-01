@@ -104,12 +104,134 @@
           }
         }
       ]
+    },
+    {
+      "id": 3,
+      "status": "ended",
+      "entries": [
+        {
+          "name": "A",
+          "carNumber": 1,
+          "times": [
+            {
+              "min": 9,
+              "sec": 49,
+              "status": "finished"
+            },
+            {
+              "min": 9,
+              "sec": 49,
+              "status": "finished"
+            }
+          ],
+          "laptime": [
+            {
+              "min": 0,
+              "sec": 0
+            }
+          ],
+          "laps": 2,
+          "fastestLap": {
+            "min": 0,
+            "sec": 0
+          }
+        },
+        {
+          "name": "B",
+          "carNumber": 2,
+          "times": [
+            {
+              "min": 9,
+              "sec": 49,
+              "status": "finished"
+            },
+            {
+              "min": 9,
+              "sec": 49,
+              "status": "finished"
+            }
+          ],
+          "laptime": [
+            {
+              "min": 0,
+              "sec": 0
+            }
+          ],
+          "laps": 2,
+          "fastestLap": {
+            "min": 0,
+            "sec": 0
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "status": "ended",
+      "entries": [
+        {
+          "name": "A",
+          "carNumber": 1
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "status": "ended",
+      "entries": [
+        {
+          "name": "A",
+          "carNumber": 1
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "status": "ended",
+      "entries": [
+        {
+          "name": "B",
+          "carNumber": 1,
+          "times": [
+            {
+              "min": 0,
+              "sec": 0,
+              "status": "finished"
+            },
+            {
+              "min": 0,
+              "sec": 0,
+              "status": "finished"
+            },
+            {
+              "min": 0,
+              "sec": 0,
+              "status": "finished"
+            }
+          ],
+          "laptime": [
+            {
+              "min": 0,
+              "sec": 0
+            },
+            {
+              "min": 0,
+              "sec": 0
+            }
+          ],
+          "laps": 3,
+          "fastestLap": {
+            "min": 0,
+            "sec": 0
+          }
+        }
+      ]
     }
   ],
-  "nextSessionId": 3,
+  "nextSessionId": 7,
   "trackMode": "danger",
   "countdown": {
-    "min": 10,
+    "min": 1,
     "sec": 0,
     "status": "ready"
   }
